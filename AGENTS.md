@@ -8,7 +8,7 @@ repository, so nothing here relies on one. `CLAUDE.md` holds `@AGENTS.md`: edit 
 
 ## Before a change
 
-- The checks are the `cargo` steps of `.github/workflows/ci.yml`: run each of them before a commit. That file is the list, and this primer does not repeat it. On Linux the build needs `libasound2-dev`.
+- CI is `.github/workflows/ci.yml`: run its `cargo` steps before a commit. This primer does not repeat them. On Linux the build needs `libasound2-dev`.
 - Branch off `main` before the first edit. A change lands through a pull request on `broomva/sensorium`; do not push to `main`.
 
 ## What the files here do not say
