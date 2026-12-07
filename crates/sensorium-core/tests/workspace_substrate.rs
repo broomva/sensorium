@@ -160,8 +160,8 @@ fn neutral_state_is_fully_neutral() {
     assert_eq!(state.focused_app, None);
     assert_eq!(state.focused_window, None);
     assert_eq!(state.selection, None);
-    assert!(state.visible_files.is_empty());
-    assert!(state.sensors.is_empty());
+    assert_eq!(state.visible_files, []);
+    assert_eq!(state.sensors, []);
     assert_eq!(state.recent_activity.ring.len(), 0);
     assert!(!state.user_state.should_tighten_threshold());
 }
